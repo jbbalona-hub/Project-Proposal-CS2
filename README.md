@@ -22,8 +22,3 @@ Many people struggle with organizing tasks, managing their time, and keeping tra
 
 ## Description of Data to be collected
 In this application there are a couple of data that is required to be collected in order to proceed. First, it will ask you for what purpose are you using this task tracker for. Second is the different tasks that they are trying to accomplish.Third is their priority levels, label each by their difficulty. Lastly is their deadlines or specific time and date. 
-
-## Sample Wireframe 
-
-## Task Schedule and Assigned Members
-
