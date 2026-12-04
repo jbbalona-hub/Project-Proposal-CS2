@@ -1,1 +1,26 @@
+Wireframe
 
+Main Menu:
+1 - Add task
+2 - View tasks
+3 - Mark task as done
+4 - Delete task
+5 - Summary
+0 - Exit
+
+Add task - type the task name and deadline, then it gets saved
+View tasks - shows all your tasks
+Mark as done - pick a task number and it changes to Done
+Delete task - pick a task number and it gets removed
+Summary - shows how many tasks are done and not done
+Exit - closes the program
+
+After every choice it loops back to the main menu.
+
+Example output:
+1 - Math homework | due Dec 7 | Not done
+2 - Science project | due Dec 10 | Done
+
+Total tasks: 2
+Done: 1
+Not done: 1
